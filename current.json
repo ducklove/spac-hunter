@@ -1,6 +1,6 @@
 {
   "source": "KRX/KIND/DART/KIS/Naver",
-  "lastUpdated": "2026-11-28 01:55:01 KST",
+  "lastUpdated": "2026-11-29 00:46:06 KST",
   "rateAssumption": {
     "annualRate": 0.03319,
     "annualRatePct": 3.319,
@@ -19,7 +19,7 @@
     }
   },
   "summary": {
-    "totalCount": 68,
+    "totalCount": 67,
     "belowIpoCount": 33,
     "nearIpoCount": 37,
     "dueSoonCount": 4,
@@ -29,8 +29,8 @@
     "mergerConfirmedCount": 3,
     "mergerEventCount": 67,
     "recentListingCount": 6,
-    "averageRatio": 1.0091,
-    "averageAnnualizedReturn": 4.49,
+    "averageRatio": 1.0088,
+    "averageAnnualizedReturn": 4.46,
     "cheapest": {
       "code": "0099X0",
       "name": "IBKS제25호스팩",
@@ -40,7 +40,7 @@
     "bestYield": {
       "code": "0099X0",
       "name": "IBKS제25호스팩",
-      "annualizedReturn": 9.39,
+      "annualizedReturn": 9.41,
       "currentPrice": 1709
     }
   },
@@ -51,7 +51,7 @@
       "ipoPrice": 2000,
       "ratio": 0.8545,
       "premiumPct": -14.55,
-      "annualizedReturn": 9.39,
+      "annualizedReturn": 9.41,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하",
@@ -65,7 +65,7 @@
       "ipoPrice": 2000,
       "ratio": 0.9385,
       "premiumPct": -6.15,
-      "annualizedReturn": 4.86,
+      "annualizedReturn": 4.87,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -91,7 +91,7 @@
       "ipoPrice": 2000,
       "ratio": 0.9415,
       "premiumPct": -5.85,
-      "annualizedReturn": 5.22,
+      "annualizedReturn": 5.23,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -195,7 +195,7 @@
       "ipoPrice": 2000,
       "ratio": 0.983,
       "premiumPct": -1.7,
-      "annualizedReturn": 3.75,
+      "annualizedReturn": 3.76,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -260,7 +260,7 @@
       "ipoPrice": 2000,
       "ratio": 0.9875,
       "premiumPct": -1.25,
-      "annualizedReturn": 5.03,
+      "annualizedReturn": 5.04,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -286,7 +286,7 @@
       "ipoPrice": 2000,
       "ratio": 0.9875,
       "premiumPct": -1.25,
-      "annualizedReturn": 3.7,
+      "annualizedReturn": 3.71,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -312,7 +312,7 @@
       "ipoPrice": 2000,
       "ratio": 0.989,
       "premiumPct": -1.1,
-      "annualizedReturn": 5.07,
+      "annualizedReturn": 5.08,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -351,7 +351,7 @@
       "ipoPrice": 2000,
       "ratio": 0.9935,
       "premiumPct": -0.65,
-      "annualizedReturn": 5.4,
+      "annualizedReturn": 5.41,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -377,7 +377,7 @@
       "ipoPrice": 2000,
       "ratio": 0.9945,
       "premiumPct": -0.55,
-      "annualizedReturn": 5.08,
+      "annualizedReturn": 5.09,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -403,7 +403,7 @@
       "ipoPrice": 2000,
       "ratio": 0.996,
       "premiumPct": -0.4,
-      "annualizedReturn": 4.41,
+      "annualizedReturn": 4.42,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -429,7 +429,7 @@
       "ipoPrice": 2000,
       "ratio": 0.9975,
       "premiumPct": -0.25,
-      "annualizedReturn": 2.68,
+      "annualizedReturn": 2.69,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -442,7 +442,7 @@
       "ipoPrice": 2000,
       "ratio": 0.9985,
       "premiumPct": -0.15,
-      "annualizedReturn": 5.13,
+      "annualizedReturn": 5.14,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -455,7 +455,7 @@
       "ipoPrice": 2000,
       "ratio": 0.999,
       "premiumPct": -0.1,
-      "annualizedReturn": 4.47,
+      "annualizedReturn": 4.48,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -468,7 +468,7 @@
       "ipoPrice": 2000,
       "ratio": 0.9995,
       "premiumPct": -0.05,
-      "annualizedReturn": 4.65,
+      "annualizedReturn": 4.66,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -494,7 +494,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0025,
       "premiumPct": 0.25,
-      "annualizedReturn": 3.64,
+      "annualizedReturn": 3.65,
       "status": "공모가 근접",
       "badges": [
         "공모가 근접"
@@ -507,7 +507,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0075,
       "premiumPct": 0.75,
-      "annualizedReturn": 5.91,
+      "annualizedReturn": 5.92,
       "status": "공모가 근접",
       "badges": [
         "공모가 근접"
@@ -520,7 +520,7 @@
       "ipoPrice": 2000,
       "ratio": 1.01,
       "premiumPct": 1.0,
-      "annualizedReturn": 4.29,
+      "annualizedReturn": 4.3,
       "status": "공모가 근접",
       "badges": [
         "공모가 근접",
@@ -560,7 +560,7 @@
       "ipoPrice": 2000,
       "ratio": 1.015,
       "premiumPct": 1.5,
-      "annualizedReturn": 6.99,
+      "annualizedReturn": 7.01,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -573,7 +573,7 @@
       "ipoPrice": 2000,
       "ratio": 1.015,
       "premiumPct": 1.5,
-      "annualizedReturn": 6.83,
+      "annualizedReturn": 6.86,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -586,7 +586,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0175,
       "premiumPct": 1.75,
-      "annualizedReturn": 5.5,
+      "annualizedReturn": 5.52,
       "status": "일반",
       "badges": [
         "일반"
@@ -599,7 +599,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0175,
       "premiumPct": 1.75,
-      "annualizedReturn": 5.79,
+      "annualizedReturn": 5.8,
       "status": "일반",
       "badges": [
         "일반"
@@ -625,7 +625,7 @@
       "ipoPrice": 2000,
       "ratio": 1.02,
       "premiumPct": 2.0,
-      "annualizedReturn": 6.87,
+      "annualizedReturn": 6.89,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -638,7 +638,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0225,
       "premiumPct": 2.25,
-      "annualizedReturn": 6.4,
+      "annualizedReturn": 6.42,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -651,7 +651,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0225,
       "premiumPct": 2.25,
-      "annualizedReturn": 8.89,
+      "annualizedReturn": 8.93,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -664,7 +664,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0275,
       "premiumPct": 2.75,
-      "annualizedReturn": 5.7,
+      "annualizedReturn": 5.72,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -677,7 +677,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0275,
       "premiumPct": 2.75,
-      "annualizedReturn": 5.22,
+      "annualizedReturn": 5.23,
       "status": "합병 신청",
       "badges": [
         "합병 신청",
@@ -691,7 +691,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0275,
       "premiumPct": 2.75,
-      "annualizedReturn": 8.83,
+      "annualizedReturn": 8.88,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -704,23 +704,10 @@
       "ipoPrice": 2000,
       "ratio": 1.03,
       "premiumPct": 3.0,
-      "annualizedReturn": 6.09,
+      "annualizedReturn": 6.12,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
-      ],
-      "mergerStatus": null
-    },
-    "473950": {
-      "name": "에스케이증권제13호스팩",
-      "currentPrice": 2060,
-      "ipoPrice": 2000,
-      "ratio": 1.03,
-      "premiumPct": 3.0,
-      "annualizedReturn": 7.75,
-      "status": "일반",
-      "badges": [
-        "일반"
       ],
       "mergerStatus": null
     },
@@ -730,7 +717,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0325,
       "premiumPct": 3.25,
-      "annualizedReturn": 4.95,
+      "annualizedReturn": 4.96,
       "status": "합병 신청",
       "badges": [
         "합병 신청",
@@ -744,7 +731,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0325,
       "premiumPct": 3.25,
-      "annualizedReturn": 4.5,
+      "annualizedReturn": 4.51,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -757,7 +744,7 @@
       "ipoPrice": 2000,
       "ratio": 1.035,
       "premiumPct": 3.5,
-      "annualizedReturn": 8.49,
+      "annualizedReturn": 8.54,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -770,7 +757,7 @@
       "ipoPrice": 2000,
       "ratio": 1.035,
       "premiumPct": 3.5,
-      "annualizedReturn": 7.09,
+      "annualizedReturn": 7.13,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -783,7 +770,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0375,
       "premiumPct": 3.75,
-      "annualizedReturn": 8.2,
+      "annualizedReturn": 8.26,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -796,7 +783,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0375,
       "premiumPct": 3.75,
-      "annualizedReturn": 7.09,
+      "annualizedReturn": 7.14,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -809,7 +796,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0375,
       "premiumPct": 3.75,
-      "annualizedReturn": 6.86,
+      "annualizedReturn": 6.91,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -822,7 +809,7 @@
       "ipoPrice": 2000,
       "ratio": 1.04,
       "premiumPct": 4.0,
-      "annualizedReturn": 6.43,
+      "annualizedReturn": 6.47,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -835,7 +822,7 @@
       "ipoPrice": 2000,
       "ratio": 1.04,
       "premiumPct": 4.0,
-      "annualizedReturn": 8.45,
+      "annualizedReturn": 8.49,
       "status": "합병 신청",
       "badges": [
         "합병 신청",
@@ -849,7 +836,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0425,
       "premiumPct": 4.25,
-      "annualizedReturn": 6.76,
+      "annualizedReturn": 6.81,
       "status": "일반",
       "badges": [
         "일반"
@@ -862,7 +849,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0475,
       "premiumPct": 4.75,
-      "annualizedReturn": 8.04,
+      "annualizedReturn": 8.12,
       "status": "일반",
       "badges": [
         "일반"
@@ -875,7 +862,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0475,
       "premiumPct": 4.75,
-      "annualizedReturn": 8.02,
+      "annualizedReturn": 8.09,
       "status": "청산 6개월 이내",
       "badges": [
         "청산 6개월 이내"
@@ -888,7 +875,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0475,
       "premiumPct": 4.75,
-      "annualizedReturn": 8.05,
+      "annualizedReturn": 8.14,
       "status": "청산 6개월 이내",
       "badges": [
         "청산 6개월 이내"
@@ -927,7 +914,7 @@
       "ipoPrice": 2000,
       "ratio": 1.3525,
       "premiumPct": 35.25,
-      "annualizedReturn": -36.77,
+      "annualizedReturn": -36.94,
       "status": "합병 확정",
       "badges": [
         "합병 확정",
@@ -945,6 +932,19 @@
       "status": "해산사유 발생",
       "badges": [
         "해산사유 발생"
+      ],
+      "mergerStatus": null
+    },
+    "473950": {
+      "name": "에스케이증권제13호스팩",
+      "currentPrice": null,
+      "ipoPrice": 2000,
+      "ratio": null,
+      "premiumPct": null,
+      "annualizedReturn": null,
+      "status": "일반",
+      "badges": [
+        "일반"
       ],
       "mergerStatus": null
     }
