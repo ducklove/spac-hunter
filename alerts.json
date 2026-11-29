@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-11-29T00:46:06.503204+09:00",
+  "generatedAt": "2026-11-30T00:47:55.078932+09:00",
   "alerts": [
+    {
+      "id": "2026-11-30|near_liquidation|477380",
+      "date": "2026-11-30",
+      "type": "near_liquidation",
+      "code": "477380",
+      "name": "미래에셋비전스팩4호",
+      "title": "미래에셋비전스팩4호 청산 6개월 이내 진입",
+      "detail": "청산예정일 2027-05-29 (D-180)",
+      "url": "https://finance.naver.com/item/main.naver?code=477380"
+    },
     {
       "id": "2026-11-28|below_ipo_enter|0037T0",
       "date": "2026-11-28",
