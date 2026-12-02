@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:38:51.533924+09:00",
+  "generatedAt": "2026-12-02T12:21:53.600716+09:00",
   "alerts": [
     {
       "id": "2026-12-01|below_ipo_enter|0004Y0",
@@ -20,6 +20,16 @@
       "title": "교보18호스팩 공모가 회복",
       "detail": "공모가 대비 0.9990 → 1.0050 (현재가 2,010)",
       "url": "https://finance.naver.com/item/main.naver?code=0041B0"
+    },
+    {
+      "id": "2026-12-01|dissolution|475250",
+      "date": "2026-12-01",
+      "type": "dissolution",
+      "code": "475250",
+      "name": "하나33호스팩",
+      "title": "하나33호스팩 해산사유 발생 공시",
+      "detail": "주요사항보고서(해산사유발생)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000179"
     },
     {
       "id": "2026-11-30|near_liquidation|477380",
