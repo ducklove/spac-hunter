@@ -1,57 +1,57 @@
 {
   "source": "KRX/KIND/DART/KIS/Naver",
-  "lastUpdated": "2026-12-07 00:54:28 KST",
+  "lastUpdated": "2026-12-08 05:05:05 KST",
   "rateAssumption": {
-    "annualRate": 0.03264,
-    "annualRatePct": 3.264,
-    "source": "KOFR 최신 공시금리 3.264%(2026.12.04)",
+    "annualRate": 0.03232,
+    "annualRatePct": 3.232,
+    "source": "KOFR 최신 공시금리 3.232%(2026.12.07)",
     "kofr": {
       "source": "KOFR",
       "sourceUrl": "https://www.kofr.kr/main.jsp",
-      "publishedDate": "2026.12.04",
-      "standardDate": "2026.12.03",
-      "latestRatePct": 3.264,
-      "rate": 0.032639999999999995,
-      "d30AvgPct": 3.14403,
-      "d90AvgPct": 3.08425,
-      "d180AvgPct": 2.89233,
-      "lastModified": "2026.12.04 10:50:01"
+      "publishedDate": "2026.12.07",
+      "standardDate": "2026.12.04",
+      "latestRatePct": 3.232,
+      "rate": 0.03232,
+      "d30AvgPct": 3.16336,
+      "d90AvgPct": 3.09313,
+      "d180AvgPct": 2.90423,
+      "lastModified": "2026.12.07 10:50:01"
     }
   },
   "summary": {
     "totalCount": 68,
-    "belowIpoCount": 33,
-    "nearIpoCount": 39,
-    "dueSoonCount": 4,
-    "dueWithinOneYearCount": 20,
+    "belowIpoCount": 35,
+    "nearIpoCount": 40,
+    "dueSoonCount": 3,
+    "dueWithinOneYearCount": 19,
     "mergerCount": 7,
     "mergerAppliedCount": 4,
     "mergerConfirmedCount": 3,
     "mergerEventCount": 69,
     "recentListingCount": 7,
-    "averageRatio": 1.0093,
-    "averageAnnualizedReturn": 4.39,
+    "averageRatio": 1.0077,
+    "averageAnnualizedReturn": 4.53,
     "cheapest": {
       "code": "0099X0",
       "name": "IBKS제25호스팩",
-      "ratio": 0.8235,
-      "currentPrice": 1647
+      "ratio": 0.834,
+      "currentPrice": 1668
     },
     "bestYield": {
       "code": "0099X0",
       "name": "IBKS제25호스팩",
-      "annualizedReturn": 11.25,
-      "currentPrice": 1647
+      "annualizedReturn": 10.66,
+      "currentPrice": 1668
     }
   },
   "prices": {
     "0099X0": {
       "name": "IBKS제25호스팩",
-      "currentPrice": 1647,
+      "currentPrice": 1668,
       "ipoPrice": 2000,
-      "ratio": 0.8235,
-      "premiumPct": -17.65,
-      "annualizedReturn": 11.25,
+      "ratio": 0.834,
+      "premiumPct": -16.6,
+      "annualizedReturn": 10.66,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하",
@@ -61,37 +61,11 @@
     },
     "0231Y0": {
       "name": "신영스팩12호",
-      "currentPrice": 1871,
-      "ipoPrice": 2000,
-      "ratio": 0.9355,
-      "premiumPct": -6.45,
-      "annualizedReturn": 4.43,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0132G0": {
-      "name": "교보20호스팩",
       "currentPrice": 1876,
       "ipoPrice": 2000,
       "ratio": 0.938,
       "premiumPct": -6.2,
-      "annualizedReturn": 6.19,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0127E0": {
-      "name": "한화플러스제6호스팩",
-      "currentPrice": 1880,
-      "ipoPrice": 2000,
-      "ratio": 0.94,
-      "premiumPct": -6.0,
-      "annualizedReturn": 5.33,
+      "annualizedReturn": 4.34,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -100,10 +74,10 @@
     },
     "0205H0": {
       "name": "에스케이증권제14호기업인수목적",
-      "currentPrice": 1881,
+      "currentPrice": 1877,
       "ipoPrice": 2000,
-      "ratio": 0.9405,
-      "premiumPct": -5.95,
+      "ratio": 0.9385,
+      "premiumPct": -6.15,
       "annualizedReturn": null,
       "status": "공모가 이하",
       "badges": [
@@ -113,24 +87,24 @@
     },
     "0222E0": {
       "name": "아이엠스팩1호",
-      "currentPrice": 1883,
+      "currentPrice": 1881,
       "ipoPrice": 2000,
-      "ratio": 0.9415,
-      "premiumPct": -5.85,
-      "annualizedReturn": 4.79,
+      "ratio": 0.9405,
+      "premiumPct": -5.95,
+      "annualizedReturn": 4.83,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
       ],
       "mergerStatus": null
     },
-    "0209J0": {
-      "name": "KB제34호스팩",
-      "currentPrice": 1886,
+    "0127E0": {
+      "name": "한화플러스제6호스팩",
+      "currentPrice": 1896,
       "ipoPrice": 2000,
-      "ratio": 0.943,
-      "premiumPct": -5.7,
-      "annualizedReturn": 4.46,
+      "ratio": 0.948,
+      "premiumPct": -5.2,
+      "annualizedReturn": 5.01,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -139,11 +113,24 @@
     },
     "0200G0": {
       "name": "한국제17호스팩",
-      "currentPrice": 1895,
+      "currentPrice": 1897,
       "ipoPrice": 2000,
-      "ratio": 0.9475,
-      "premiumPct": -5.25,
-      "annualizedReturn": 4.85,
+      "ratio": 0.9485,
+      "premiumPct": -5.15,
+      "annualizedReturn": 4.82,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0209J0": {
+      "name": "KB제34호스팩",
+      "currentPrice": 1898,
+      "ipoPrice": 2000,
+      "ratio": 0.949,
+      "premiumPct": -5.1,
+      "annualizedReturn": 4.21,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -152,11 +139,11 @@
     },
     "0197V0": {
       "name": "엔에이치스팩34호",
-      "currentPrice": 1903,
+      "currentPrice": 1899,
       "ipoPrice": 2000,
-      "ratio": 0.9515,
-      "premiumPct": -4.85,
-      "annualizedReturn": 3.7,
+      "ratio": 0.9495,
+      "premiumPct": -5.05,
+      "annualizedReturn": 3.79,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -165,11 +152,11 @@
     },
     "0164H0": {
       "name": "한국제16호스팩",
-      "currentPrice": 1910,
+      "currentPrice": 1921,
       "ipoPrice": 2000,
-      "ratio": 0.955,
-      "premiumPct": -4.5,
-      "annualizedReturn": 4.97,
+      "ratio": 0.9605,
+      "premiumPct": -3.95,
+      "annualizedReturn": 4.73,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -178,24 +165,51 @@
     },
     "0165X0": {
       "name": "메리츠제2호스팩",
-      "currentPrice": 1917,
+      "currentPrice": 1924,
       "ipoPrice": 2000,
-      "ratio": 0.9585,
-      "premiumPct": -4.15,
-      "annualizedReturn": 4.77,
+      "ratio": 0.962,
+      "premiumPct": -3.8,
+      "annualizedReturn": 4.62,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
       ],
       "mergerStatus": null
     },
-    "0096B0": {
-      "name": "삼성스팩12호",
-      "currentPrice": 1954,
+    "498390": {
+      "name": "한화플러스제5호스팩",
+      "currentPrice": 1948,
       "ipoPrice": 2000,
-      "ratio": 0.977,
-      "premiumPct": -2.3,
-      "annualizedReturn": 3.87,
+      "ratio": 0.974,
+      "premiumPct": -2.6,
+      "annualizedReturn": 6.79,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하",
+        "합병 확정"
+      ],
+      "mergerStatus": "합병 확정"
+    },
+    "0072Z0": {
+      "name": "KB제33호스팩",
+      "currentPrice": 1958,
+      "ipoPrice": 2000,
+      "ratio": 0.979,
+      "premiumPct": -2.1,
+      "annualizedReturn": 5.65,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0096D0": {
+      "name": "미래에셋비전스팩9호",
+      "currentPrice": 1959,
+      "ipoPrice": 2000,
+      "ratio": 0.9795,
+      "premiumPct": -2.05,
+      "annualizedReturn": 5.42,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -215,65 +229,26 @@
       ],
       "mergerStatus": null
     },
+    "0131D0": {
+      "name": "키움히어로제2호스팩",
+      "currentPrice": 1965,
+      "ipoPrice": 2000,
+      "ratio": 0.9825,
+      "premiumPct": -1.75,
+      "annualizedReturn": 3.09,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
     "0129K0": {
       "name": "신한제18호스팩",
-      "currentPrice": 1964,
+      "currentPrice": 1966,
       "ipoPrice": 2000,
-      "ratio": 0.982,
-      "premiumPct": -1.8,
-      "annualizedReturn": 3.42,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0101C0": {
-      "name": "하나36호스팩",
-      "currentPrice": 1972,
-      "ipoPrice": 2000,
-      "ratio": 0.986,
-      "premiumPct": -1.4,
-      "annualizedReturn": 3.84,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0098T0": {
-      "name": "교보19호스팩",
-      "currentPrice": 1974,
-      "ipoPrice": 2000,
-      "ratio": 0.987,
-      "premiumPct": -1.3,
-      "annualizedReturn": 4.05,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0099W0": {
-      "name": "미래에셋비전스팩11호",
-      "currentPrice": 1974,
-      "ipoPrice": 2000,
-      "ratio": 0.987,
-      "premiumPct": -1.3,
-      "annualizedReturn": 3.59,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0044K0": {
-      "name": "삼성스팩10호",
-      "currentPrice": 1974,
-      "ipoPrice": 2000,
-      "ratio": 0.987,
-      "premiumPct": -1.3,
-      "annualizedReturn": 5.29,
+      "ratio": 0.983,
+      "premiumPct": -1.7,
+      "annualizedReturn": 3.37,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -282,11 +257,76 @@
     },
     "0130H0": {
       "name": "엔에이치스팩33호",
+      "currentPrice": 1973,
+      "ipoPrice": 2000,
+      "ratio": 0.9865,
+      "premiumPct": -1.35,
+      "annualizedReturn": 2.78,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0099W0": {
+      "name": "미래에셋비전스팩11호",
       "currentPrice": 1975,
       "ipoPrice": 2000,
       "ratio": 0.9875,
       "premiumPct": -1.25,
-      "annualizedReturn": 2.73,
+      "annualizedReturn": 3.57,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0101C0": {
+      "name": "하나36호스팩",
+      "currentPrice": 1975,
+      "ipoPrice": 2000,
+      "ratio": 0.9875,
+      "premiumPct": -1.25,
+      "annualizedReturn": 3.76,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0132G0": {
+      "name": "교보20호스팩",
+      "currentPrice": 1976,
+      "ipoPrice": 2000,
+      "ratio": 0.988,
+      "premiumPct": -1.2,
+      "annualizedReturn": 3.72,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0098T0": {
+      "name": "교보19호스팩",
+      "currentPrice": 1980,
+      "ipoPrice": 2000,
+      "ratio": 0.99,
+      "premiumPct": -1.0,
+      "annualizedReturn": 3.89,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0044K0": {
+      "name": "삼성스팩10호",
+      "currentPrice": 1980,
+      "ipoPrice": 2000,
+      "ratio": 0.99,
+      "premiumPct": -1.0,
+      "annualizedReturn": 5.1,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -295,63 +335,11 @@
     },
     "0134X0": {
       "name": "대신밸런스제20호스팩",
-      "currentPrice": 1976,
-      "ipoPrice": 2000,
-      "ratio": 0.988,
-      "premiumPct": -1.2,
-      "annualizedReturn": 2.54,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0041J0": {
-      "name": "엘에스스팩1호",
       "currentPrice": 1981,
       "ipoPrice": 2000,
       "ratio": 0.9905,
       "premiumPct": -0.95,
-      "annualizedReturn": 5.37,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0072Z0": {
-      "name": "KB제33호스팩",
-      "currentPrice": 1982,
-      "ipoPrice": 2000,
-      "ratio": 0.991,
-      "premiumPct": -0.9,
-      "annualizedReturn": 4.88,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0131D0": {
-      "name": "키움히어로제2호스팩",
-      "currentPrice": 1983,
-      "ipoPrice": 2000,
-      "ratio": 0.9915,
-      "premiumPct": -0.85,
-      "annualizedReturn": 2.67,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0105P0": {
-      "name": "유진스팩12호",
-      "currentPrice": 1984,
-      "ipoPrice": 2000,
-      "ratio": 0.992,
-      "premiumPct": -0.8,
-      "annualizedReturn": 4.22,
+      "annualizedReturn": 2.43,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -360,24 +348,11 @@
     },
     "496070": {
       "name": "신한제16호스팩",
-      "currentPrice": 1985,
+      "currentPrice": 1982,
       "ipoPrice": 2000,
-      "ratio": 0.9925,
-      "premiumPct": -0.75,
-      "annualizedReturn": 5.7,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0097F0": {
-      "name": "미래에셋비전스팩10호",
-      "currentPrice": 1986,
-      "ipoPrice": 2000,
-      "ratio": 0.993,
-      "premiumPct": -0.7,
-      "annualizedReturn": 3.26,
+      "ratio": 0.991,
+      "premiumPct": -0.9,
+      "annualizedReturn": 5.83,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -386,11 +361,63 @@
     },
     "0115H0": {
       "name": "삼성스팩13호",
-      "currentPrice": 1986,
+      "currentPrice": 1985,
       "ipoPrice": 2000,
-      "ratio": 0.993,
-      "premiumPct": -0.7,
-      "annualizedReturn": 2.75,
+      "ratio": 0.9925,
+      "premiumPct": -0.75,
+      "annualizedReturn": 2.78,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0105P0": {
+      "name": "유진스팩12호",
+      "currentPrice": 1985,
+      "ipoPrice": 2000,
+      "ratio": 0.9925,
+      "premiumPct": -0.75,
+      "annualizedReturn": 4.2,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0054V0": {
+      "name": "엔에이치스팩32호",
+      "currentPrice": 1988,
+      "ipoPrice": 2000,
+      "ratio": 0.994,
+      "premiumPct": -0.6,
+      "annualizedReturn": 4.17,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0041J0": {
+      "name": "엘에스스팩1호",
+      "currentPrice": 1988,
+      "ipoPrice": 2000,
+      "ratio": 0.994,
+      "premiumPct": -0.6,
+      "annualizedReturn": 5.13,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0097F0": {
+      "name": "미래에셋비전스팩10호",
+      "currentPrice": 1989,
+      "ipoPrice": 2000,
+      "ratio": 0.9945,
+      "premiumPct": -0.55,
+      "annualizedReturn": 3.18,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -403,7 +430,7 @@
       "ipoPrice": 2000,
       "ratio": 0.995,
       "premiumPct": -0.5,
-      "annualizedReturn": 5.12,
+      "annualizedReturn": 5.13,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -416,7 +443,7 @@
       "ipoPrice": 2000,
       "ratio": 0.995,
       "premiumPct": -0.5,
-      "annualizedReturn": 4.61,
+      "annualizedReturn": 4.62,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -425,11 +452,11 @@
     },
     "0041L0": {
       "name": "하나35호스팩",
-      "currentPrice": 1992,
+      "currentPrice": 1994,
       "ipoPrice": 2000,
-      "ratio": 0.996,
-      "premiumPct": -0.4,
-      "annualizedReturn": 4.61,
+      "ratio": 0.997,
+      "premiumPct": -0.3,
+      "annualizedReturn": 4.55,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -438,11 +465,24 @@
     },
     "0041B0": {
       "name": "교보18호스팩",
-      "currentPrice": 1993,
+      "currentPrice": 1996,
       "ipoPrice": 2000,
-      "ratio": 0.9965,
-      "premiumPct": -0.35,
-      "annualizedReturn": 4.71,
+      "ratio": 0.998,
+      "premiumPct": -0.2,
+      "annualizedReturn": 4.62,
+      "status": "공모가 이하",
+      "badges": [
+        "공모가 이하"
+      ],
+      "mergerStatus": null
+    },
+    "0096B0": {
+      "name": "삼성스팩12호",
+      "currentPrice": 1997,
+      "ipoPrice": 2000,
+      "ratio": 0.9985,
+      "premiumPct": -0.15,
+      "annualizedReturn": 2.67,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -451,24 +491,11 @@
     },
     "0004Y0": {
       "name": "디비금융제14호스팩",
-      "currentPrice": 1995,
-      "ipoPrice": 2000,
-      "ratio": 0.9975,
-      "premiumPct": -0.25,
-      "annualizedReturn": 4.85,
-      "status": "공모가 이하",
-      "badges": [
-        "공모가 이하"
-      ],
-      "mergerStatus": null
-    },
-    "0096D0": {
-      "name": "미래에셋비전스팩9호",
       "currentPrice": 1999,
       "ipoPrice": 2000,
       "ratio": 0.9995,
       "premiumPct": -0.05,
-      "annualizedReturn": 4.27,
+      "annualizedReturn": 4.72,
       "status": "공모가 이하",
       "badges": [
         "공모가 이하"
@@ -481,7 +508,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0,
       "premiumPct": 0.0,
-      "annualizedReturn": 4.7,
+      "annualizedReturn": 4.71,
       "status": "공모가 근접",
       "badges": [
         "공모가 근접"
@@ -494,36 +521,24 @@
       "ipoPrice": 2000,
       "ratio": 1.0,
       "premiumPct": 0.0,
-      "annualizedReturn": 5.07,
+      "annualizedReturn": 5.08,
       "status": "공모가 근접",
       "badges": [
         "공모가 근접"
       ],
       "mergerStatus": null
     },
-    "0054V0": {
-      "name": "엔에이치스팩32호",
-      "currentPrice": 2000,
+    "488060": {
+      "name": "유진스팩11호",
+      "currentPrice": 2010,
       "ipoPrice": 2000,
-      "ratio": 1.0,
-      "premiumPct": 0.0,
-      "annualizedReturn": 3.83,
+      "ratio": 1.005,
+      "premiumPct": 0.5,
+      "annualizedReturn": 9.19,
       "status": "공모가 근접",
       "badges": [
-        "공모가 근접"
-      ],
-      "mergerStatus": null
-    },
-    "487360": {
-      "name": "신한제14호스팩",
-      "currentPrice": 2015,
-      "ipoPrice": 2000,
-      "ratio": 1.0075,
-      "premiumPct": 0.75,
-      "annualizedReturn": 7.09,
-      "status": "공모가 근접",
-      "badges": [
-        "공모가 근접"
+        "공모가 근접",
+        "청산 1년 이내"
       ],
       "mergerStatus": null
     },
@@ -533,7 +548,20 @@
       "ipoPrice": 2000,
       "ratio": 1.0075,
       "premiumPct": 0.75,
-      "annualizedReturn": 6.06,
+      "annualizedReturn": 6.07,
+      "status": "공모가 근접",
+      "badges": [
+        "공모가 근접"
+      ],
+      "mergerStatus": null
+    },
+    "0091W0": {
+      "name": "신영스팩11호",
+      "currentPrice": 2020,
+      "ipoPrice": 2000,
+      "ratio": 1.01,
+      "premiumPct": 1.0,
+      "annualizedReturn": 4.14,
       "status": "공모가 근접",
       "badges": [
         "공모가 근접"
@@ -542,53 +570,40 @@
     },
     "466690": {
       "name": "키움히어로제1호스팩",
-      "currentPrice": 2020,
+      "currentPrice": 2025,
       "ipoPrice": 2000,
-      "ratio": 1.01,
-      "premiumPct": 1.0,
-      "annualizedReturn": 2.33,
-      "status": "공모가 근접",
+      "ratio": 1.0125,
+      "premiumPct": 1.25,
+      "annualizedReturn": 2.2,
+      "status": "일반",
       "badges": [
-        "공모가 근접"
+        "일반"
       ],
       "mergerStatus": null
     },
     "0088D0": {
       "name": "메리츠제1호스팩",
-      "currentPrice": 2025,
+      "currentPrice": 2030,
       "ipoPrice": 2000,
-      "ratio": 1.0125,
-      "premiumPct": 1.25,
-      "annualizedReturn": 2.53,
+      "ratio": 1.015,
+      "premiumPct": 1.5,
+      "annualizedReturn": 2.4,
       "status": "일반",
       "badges": [
         "일반"
       ],
       "mergerStatus": null
     },
-    "0091W0": {
-      "name": "신영스팩11호",
-      "currentPrice": 2030,
+    "487360": {
+      "name": "신한제14호스팩",
+      "currentPrice": 2035,
       "ipoPrice": 2000,
-      "ratio": 1.015,
-      "premiumPct": 1.5,
-      "annualizedReturn": 3.85,
+      "ratio": 1.0175,
+      "premiumPct": 1.75,
+      "annualizedReturn": 5.96,
       "status": "일반",
       "badges": [
         "일반"
-      ],
-      "mergerStatus": null
-    },
-    "488060": {
-      "name": "유진스팩11호",
-      "currentPrice": 2030,
-      "ipoPrice": 2000,
-      "ratio": 1.015,
-      "premiumPct": 1.5,
-      "annualizedReturn": 7.77,
-      "status": "청산 1년 이내",
-      "badges": [
-        "청산 1년 이내"
       ],
       "mergerStatus": null
     },
@@ -598,20 +613,7 @@
       "ipoPrice": 2000,
       "ratio": 1.02,
       "premiumPct": 2.0,
-      "annualizedReturn": 6.59,
-      "status": "청산 1년 이내",
-      "badges": [
-        "청산 1년 이내"
-      ],
-      "mergerStatus": null
-    },
-    "487830": {
-      "name": "신한제15호스팩",
-      "currentPrice": 2040,
-      "ipoPrice": 2000,
-      "ratio": 1.02,
-      "premiumPct": 2.0,
-      "annualizedReturn": 6.92,
+      "annualizedReturn": 6.61,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -624,7 +626,7 @@
       "ipoPrice": 2000,
       "ratio": 1.02,
       "premiumPct": 2.0,
-      "annualizedReturn": 6.41,
+      "annualizedReturn": 6.43,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -637,20 +639,33 @@
       "ipoPrice": 2000,
       "ratio": 1.0225,
       "premiumPct": 2.25,
-      "annualizedReturn": 5.08,
+      "annualizedReturn": 5.09,
       "status": "일반",
       "badges": [
         "일반"
       ],
       "mergerStatus": null
     },
+    "487830": {
+      "name": "신한제15호스팩",
+      "currentPrice": 2045,
+      "ipoPrice": 2000,
+      "ratio": 1.0225,
+      "premiumPct": 2.25,
+      "annualizedReturn": 6.62,
+      "status": "청산 1년 이내",
+      "badges": [
+        "청산 1년 이내"
+      ],
+      "mergerStatus": null
+    },
     "486630": {
       "name": "KB제30호스팩",
-      "currentPrice": 2055,
+      "currentPrice": 2050,
       "ipoPrice": 2000,
-      "ratio": 1.0275,
-      "premiumPct": 2.75,
-      "annualizedReturn": 6.71,
+      "ratio": 1.025,
+      "premiumPct": 2.5,
+      "annualizedReturn": 7.14,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -659,11 +674,11 @@
     },
     "489210": {
       "name": "교보17호스팩",
-      "currentPrice": 2055,
+      "currentPrice": 2050,
       "ipoPrice": 2000,
-      "ratio": 1.0275,
-      "premiumPct": 2.75,
-      "annualizedReturn": 5.87,
+      "ratio": 1.025,
+      "premiumPct": 2.5,
+      "annualizedReturn": 6.2,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -676,7 +691,21 @@
       "ipoPrice": 2000,
       "ratio": 1.0275,
       "premiumPct": 2.75,
-      "annualizedReturn": 5.34,
+      "annualizedReturn": 5.36,
+      "status": "합병 신청",
+      "badges": [
+        "합병 신청",
+        "청산 1년 이내"
+      ],
+      "mergerStatus": "합병 신청"
+    },
+    "482520": {
+      "name": "교보16호스팩",
+      "currentPrice": 2065,
+      "ipoPrice": 2000,
+      "ratio": 1.0325,
+      "premiumPct": 3.25,
+      "annualizedReturn": 5.09,
       "status": "합병 신청",
       "badges": [
         "합병 신청",
@@ -686,56 +715,29 @@
     },
     "473950": {
       "name": "에스케이증권제13호스팩",
-      "currentPrice": 2060,
+      "currentPrice": 2065,
       "ipoPrice": 2000,
-      "ratio": 1.03,
-      "premiumPct": 3.0,
-      "annualizedReturn": 8.13,
+      "ratio": 1.0325,
+      "premiumPct": 3.25,
+      "annualizedReturn": 7.67,
       "status": "일반",
       "badges": [
         "일반"
       ],
       "mergerStatus": null
     },
-    "482520": {
-      "name": "교보16호스팩",
+    "481890": {
+      "name": "엔에이치스팩31호",
       "currentPrice": 2065,
       "ipoPrice": 2000,
       "ratio": 1.0325,
       "premiumPct": 3.25,
-      "annualizedReturn": 5.07,
-      "status": "합병 신청",
-      "badges": [
-        "합병 신청",
-        "청산 1년 이내"
-      ],
-      "mergerStatus": "합병 신청"
-    },
-    "478110": {
-      "name": "이베스트스팩6호",
-      "currentPrice": 2065,
-      "ipoPrice": 2000,
-      "ratio": 1.0325,
-      "premiumPct": 3.25,
-      "annualizedReturn": 8.2,
+      "annualizedReturn": 7.33,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
       ],
       "mergerStatus": null
-    },
-    "498390": {
-      "name": "한화플러스제5호스팩",
-      "currentPrice": 2065,
-      "ipoPrice": 2000,
-      "ratio": 1.0325,
-      "premiumPct": 3.25,
-      "annualizedReturn": 2.92,
-      "status": "합병 확정",
-      "badges": [
-        "합병 확정"
-      ],
-      "mergerStatus": "합병 확정"
     },
     "478390": {
       "name": "KB제29호스팩",
@@ -743,7 +745,7 @@
       "ipoPrice": 2000,
       "ratio": 1.035,
       "premiumPct": 3.5,
-      "annualizedReturn": 8.06,
+      "annualizedReturn": 8.11,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -756,59 +758,33 @@
       "ipoPrice": 2000,
       "ratio": 1.035,
       "premiumPct": 3.5,
-      "annualizedReturn": 4.33,
+      "annualizedReturn": 4.35,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
       ],
       "mergerStatus": null
     },
-    "477470": {
-      "name": "미래에셋비전스팩5호",
+    "478110": {
+      "name": "이베스트스팩6호",
       "currentPrice": 2070,
       "ipoPrice": 2000,
       "ratio": 1.035,
       "premiumPct": 3.5,
-      "annualizedReturn": 8.15,
+      "annualizedReturn": 7.7,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
       ],
       "mergerStatus": null
     },
-    "478440": {
-      "name": "미래에셋비전스팩6호",
+    "479880": {
+      "name": "한국제15호스팩",
       "currentPrice": 2070,
       "ipoPrice": 2000,
       "ratio": 1.035,
       "premiumPct": 3.5,
-      "annualizedReturn": 7.87,
-      "status": "청산 1년 이내",
-      "badges": [
-        "청산 1년 이내"
-      ],
-      "mergerStatus": null
-    },
-    "477340": {
-      "name": "에이치엠씨제7호스팩",
-      "currentPrice": 2070,
-      "ipoPrice": 2000,
-      "ratio": 1.035,
-      "premiumPct": 3.5,
-      "annualizedReturn": 9.01,
-      "status": "청산 1년 이내",
-      "badges": [
-        "청산 1년 이내"
-      ],
-      "mergerStatus": null
-    },
-    "481890": {
-      "name": "엔에이치스팩31호",
-      "currentPrice": 2070,
-      "ipoPrice": 2000,
-      "ratio": 1.035,
-      "premiumPct": 3.5,
-      "annualizedReturn": 6.79,
+      "annualizedReturn": 7.55,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -821,20 +797,46 @@
       "ipoPrice": 2000,
       "ratio": 1.0375,
       "premiumPct": 3.75,
-      "annualizedReturn": 8.44,
+      "annualizedReturn": 8.5,
       "status": "일반",
       "badges": [
         "일반"
       ],
       "mergerStatus": null
     },
-    "479880": {
-      "name": "한국제15호스팩",
+    "477470": {
+      "name": "미래에셋비전스팩5호",
       "currentPrice": 2075,
       "ipoPrice": 2000,
       "ratio": 1.0375,
       "premiumPct": 3.75,
-      "annualizedReturn": 6.91,
+      "annualizedReturn": 7.58,
+      "status": "청산 1년 이내",
+      "badges": [
+        "청산 1년 이내"
+      ],
+      "mergerStatus": null
+    },
+    "478440": {
+      "name": "미래에셋비전스팩6호",
+      "currentPrice": 2075,
+      "ipoPrice": 2000,
+      "ratio": 1.0375,
+      "premiumPct": 3.75,
+      "annualizedReturn": 7.32,
+      "status": "청산 1년 이내",
+      "badges": [
+        "청산 1년 이내"
+      ],
+      "mergerStatus": null
+    },
+    "477340": {
+      "name": "에이치엠씨제7호스팩",
+      "currentPrice": 2075,
+      "ipoPrice": 2000,
+      "ratio": 1.0375,
+      "premiumPct": 3.75,
+      "annualizedReturn": 8.44,
       "status": "청산 1년 이내",
       "badges": [
         "청산 1년 이내"
@@ -843,11 +845,11 @@
     },
     "477380": {
       "name": "미래에셋비전스팩4호",
-      "currentPrice": 2080,
+      "currentPrice": 2085,
       "ipoPrice": 2000,
-      "ratio": 1.04,
-      "premiumPct": 4.0,
-      "annualizedReturn": 8.06,
+      "ratio": 1.0425,
+      "premiumPct": 4.25,
+      "annualizedReturn": 7.4,
       "status": "청산 6개월 이내",
       "badges": [
         "청산 6개월 이내"
@@ -860,10 +862,10 @@
       "ipoPrice": 2000,
       "ratio": 1.045,
       "premiumPct": 4.5,
-      "annualizedReturn": 9.67,
-      "status": "청산 6개월 이내",
+      "annualizedReturn": 9.77,
+      "status": "일반",
       "badges": [
-        "청산 6개월 이내"
+        "일반"
       ],
       "mergerStatus": null
     },
@@ -873,7 +875,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0475,
       "premiumPct": 4.75,
-      "annualizedReturn": 8.77,
+      "annualizedReturn": 8.86,
       "status": "일반",
       "badges": [
         "일반"
@@ -886,7 +888,7 @@
       "ipoPrice": 2000,
       "ratio": 1.0525,
       "premiumPct": 5.25,
-      "annualizedReturn": 7.87,
+      "annualizedReturn": 7.93,
       "status": "청산 6개월 이내",
       "badges": [
         "청산 6개월 이내"
@@ -921,30 +923,17 @@
     },
     "469480": {
       "name": "IBKS제24호스팩",
-      "currentPrice": 3090,
+      "currentPrice": 2825,
       "ipoPrice": 2000,
-      "ratio": 1.545,
-      "premiumPct": 54.5,
-      "annualizedReturn": -54.06,
+      "ratio": 1.4125,
+      "premiumPct": 41.25,
+      "annualizedReturn": -44.18,
       "status": "합병 확정",
       "badges": [
         "합병 확정",
         "청산 6개월 이내"
       ],
       "mergerStatus": "합병 확정"
-    },
-    "474930": {
-      "name": "신한제13호스팩",
-      "currentPrice": null,
-      "ipoPrice": 2000,
-      "ratio": null,
-      "premiumPct": null,
-      "annualizedReturn": null,
-      "status": "해산사유 발생",
-      "badges": [
-        "해산사유 발생"
-      ],
-      "mergerStatus": null
     },
     "475250": {
       "name": "하나33호스팩",

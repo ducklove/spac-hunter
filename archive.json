@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-11-27T02:13:37.491590+09:00",
-  "count": 11,
+  "updatedAt": "2026-12-08T05:05:05.007609+09:00",
+  "count": 12,
   "spacs": [
+    {
+      "code": "474930",
+      "name": "신한제13호스팩",
+      "sponsor": "신한",
+      "listingDate": null,
+      "ipoPrice": 2000,
+      "mergerStatus": null,
+      "mergerPriceRecords": [],
+      "finalPrice": null,
+      "finalRatio": null,
+      "badges": [
+        "해산사유 발생"
+      ],
+      "lastSeen": "2026-12-07 00:54:28 KST",
+      "archivedAt": "2026-12-08T05:05:05.007609+09:00",
+      "delistReasonGuess": "사유 미확인"
+    },
     {
       "code": "474660",
       "name": "신한제12호스팩",
