@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-08T05:05:05.007609+09:00",
+  "generatedAt": "2026-12-09T03:56:59.664931+09:00",
   "alerts": [
+    {
+      "id": "2026-12-09|below_ipo_enter|0037T0",
+      "date": "2026-12-09",
+      "type": "below_ipo_enter",
+      "code": "0037T0",
+      "name": "KB제32호스팩",
+      "title": "KB제32호스팩 공모가 이하 진입",
+      "detail": "공모가 대비 1.0000 → 0.9805 (현재가 1,961)",
+      "url": "https://finance.naver.com/item/main.naver?code=0037T0"
+    },
+    {
+      "id": "2026-12-09|below_ipo_enter|0071M0",
+      "date": "2026-12-09",
+      "type": "below_ipo_enter",
+      "code": "0071M0",
+      "name": "삼성스팩11호",
+      "title": "삼성스팩11호 공모가 이하 진입",
+      "detail": "공모가 대비 1.0000 → 0.9970 (현재가 1,994)",
+      "url": "https://finance.naver.com/item/main.naver?code=0071M0"
+    },
     {
       "id": "2026-12-08|below_ipo_enter|0054V0",
       "date": "2026-12-08",
@@ -29,6 +49,26 @@
       "name": "신한제13호스팩",
       "title": "신한제13호스팩 유니버스 제외(상폐 추정)",
       "detail": "사유 미확인"
+    },
+    {
+      "id": "2026-12-08|dissolution|473000",
+      "date": "2026-12-08",
+      "type": "dissolution",
+      "code": "473000",
+      "name": "에스케이증권제12호스팩",
+      "title": "에스케이증권제12호스팩 해산사유 발생 공시",
+      "detail": "주요사항보고서(해산사유발생)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000096"
+    },
+    {
+      "id": "2026-12-08|dissolution|474490",
+      "date": "2026-12-08",
+      "type": "dissolution",
+      "code": "474490",
+      "name": "유안타제16호스팩",
+      "title": "유안타제16호스팩 해산사유 발생 공시",
+      "detail": "주요사항보고서(해산사유발생)",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000221"
     },
     {
       "id": "2026-12-05|below_ipo_enter|0041B0",
