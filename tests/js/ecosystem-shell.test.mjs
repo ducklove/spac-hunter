@@ -43,7 +43,7 @@ test('head: vc-tokens.css가 style.css보다 먼저, vc-shell.js는 defer로 로
   assert.match(html, new RegExp(`<script defer src="\\./assets/vc-shell\\.js\\?v=${SHELL_LABEL}"></script>`));
   assert.match(
     html,
-    new RegExp(`portfolio-held-badges\\.js\\?v=${HELD_BADGES_VERSION}"`),
+    new RegExp(`portfolio-held-badges\\.js\\?v=${HELD_BADGES_VERSION}" data-show-quantity`),
     '보유 배지 ?v=는 레지스트리 heldBadges.version과 같다'
   );
 });

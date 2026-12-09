@@ -555,6 +555,11 @@ vc-shell > .hub-link {
   white-space: nowrap;
 }
 
+.spac-name:has(.portfolio-held-badge) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .code {
   color: var(--faint);
   font-size: 11px;
