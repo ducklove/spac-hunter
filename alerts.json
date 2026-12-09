@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-09T03:56:59.664931+09:00",
+  "generatedAt": "2026-12-10T06:32:35.999906+09:00",
   "alerts": [
+    {
+      "id": "2026-12-10|below_ipo_exit|0054V0",
+      "date": "2026-12-10",
+      "type": "below_ipo_exit",
+      "code": "0054V0",
+      "name": "엔에이치스팩32호",
+      "title": "엔에이치스팩32호 공모가 회복",
+      "detail": "공모가 대비 0.9890 → 1.0000 (현재가 2,000)",
+      "url": "https://finance.naver.com/item/main.naver?code=0054V0"
+    },
+    {
+      "id": "2026-12-10|delisted|475250",
+      "date": "2026-12-10",
+      "type": "delisted",
+      "code": "475250",
+      "name": "하나33호스팩",
+      "title": "하나33호스팩 유니버스 제외(상폐 추정)",
+      "detail": "사유 미확인"
+    },
     {
       "id": "2026-12-09|below_ipo_enter|0037T0",
       "date": "2026-12-09",

@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-08T05:05:05.007609+09:00",
-  "count": 12,
+  "updatedAt": "2026-12-10T06:32:35.999906+09:00",
+  "count": 13,
   "spacs": [
+    {
+      "code": "475250",
+      "name": "하나33호스팩",
+      "sponsor": "하나",
+      "listingDate": null,
+      "ipoPrice": 2000,
+      "mergerStatus": null,
+      "mergerPriceRecords": [],
+      "finalPrice": null,
+      "finalRatio": null,
+      "badges": [
+        "해산사유 발생"
+      ],
+      "lastSeen": "2026-12-09 03:56:59 KST",
+      "archivedAt": "2026-12-10T06:32:35.999906+09:00",
+      "delistReasonGuess": "사유 미확인"
+    },
     {
       "code": "474930",
       "name": "신한제13호스팩",
