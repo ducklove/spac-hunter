@@ -671,6 +671,17 @@ vc-shell > .hub-link {
   margin-top: 5px;
 }
 
+.selected-quote { text-align: right; }
+
+.nh-order-link:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 8px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
 .selected-price {
   text-align: right;
   font-size: 28px;
@@ -1125,6 +1136,7 @@ tbody tr.active {
     grid-template-columns: 1fr;
   }
 
+  .selected-quote,
   .selected-price,
   .selected-change {
     text-align: left;

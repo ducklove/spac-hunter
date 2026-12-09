@@ -931,9 +931,25 @@
     shell.setStock(code || null, name || null);
   }
 
+  function syncOrderLink(item) {
+    const link = document.getElementById('nhOrderLink');
+    const code = normalizeCode(item?.code);
+    link.hidden = !/^[0-9][0-9A-Z]{5}$/.test(code);
+    if (link.hidden) {
+      link.removeAttribute('href');
+      return;
+    }
+    // 첫 방문이나 교차 사이트 쿠키가 차단된 경우에도 로그인 후 같은 주문창으로 돌아간다.
+    const url = new URL('/login', document.querySelector('vc-shell > .hub-link').href);
+    url.searchParams.set('return_to', `/portfolio?order=${code}`);
+    link.href = url.href;
+    link.setAttribute('aria-label', `${item.name} NH 호가·주문 (새 탭)`);
+  }
+
   function renderSelected() {
     const item = selectedSpac();
     syncShellStock(item);
+    syncOrderLink(item);
     syncSimulationDefault(item);
     renderSimulation();
     renderDisclosures(item);

@@ -40,7 +40,7 @@ html[data-embed] footer { display: none !important; }
 html[data-embed] .container { padding-top: 14px !important; }
 </style>
 <link rel="stylesheet" href="./assets/vc-tokens.css?v=1.1.0">
-<link rel="stylesheet" href="assets/style.css?v=20261209-held-quantity">
+<link rel="stylesheet" href="assets/style.css?v=20261209-nh-order">
 <script defer src="./assets/vc-shell.js?v=1.1.0"></script>
 <script defer src="./assets/analytics.js" data-project="spac-hunter"></script>
 <script defer src="https://ducklove.duckdns.org:3691/js/portfolio-held-badges.js?v=20260930-vc" data-show-quantity></script>
@@ -188,9 +188,10 @@ html[data-embed] .container { padding-top: 14px !important; }
           <div class="selected-meta" id="selectedMeta">-</div>
           <div class="badge-row" id="selectedBadges"></div>
         </div>
-        <div>
+        <div class="selected-quote">
           <div class="selected-price" id="selectedPrice">-</div>
           <div class="selected-change" id="selectedChange">-</div>
+          <a id="nhOrderLink" class="button nh-order-link" target="_blank" rel="noopener noreferrer" hidden>NH 호가·주문 ↗</a>
         </div>
       </div>
 
@@ -356,6 +357,6 @@ html[data-embed] .container { padding-top: 14px !important; }
 <script src="assets/data-loader.js?v=20260729-chart-axis"></script>
 <script src="assets/live-prices.js?v=20261014-krx"></script>
 <script src="assets/event-news.js?v=20260921-news"></script>
-<script src="assets/app.js?v=20261116-table-change"></script>
+<script src="assets/app.js?v=20261209-nh-order"></script>
 </body>
 </html>
