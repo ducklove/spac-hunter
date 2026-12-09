@@ -688,7 +688,8 @@ vc-shell > .hub-link {
 #nhOrderDialog[open] { display: flex; flex-direction: column; }
 #nhOrderDialog::backdrop { background: rgb(0 0 0 / 48%); }
 .nh-order-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 16px; border-bottom: 1px solid var(--border); }
-.nh-order-header h2 { margin: 0; font-size: 16px; }
+.nh-order-header h2 { margin: 0; font-size: 16px; word-break: keep-all; overflow-wrap: anywhere; }
+.nh-order-header form { flex: none; white-space: nowrap; }
 #nhOrderContent { flex: 1; min-height: 0; }
 #nhOrderContent iframe { display: block; width: 100%; height: 100%; border: 0; }
 
