@@ -931,19 +931,50 @@
     shell.setStock(code || null, name || null);
   }
 
+  const orderCodeValid = code => /^[0-9][0-9A-Z]{5}$/.test(code);
   function syncOrderLink(item) {
-    const link = document.getElementById('nhOrderLink');
+    const button = document.getElementById('nhOrderLink');
     const code = normalizeCode(item?.code);
-    link.hidden = !/^[0-9][0-9A-Z]{5}$/.test(code);
-    if (link.hidden) {
-      link.removeAttribute('href');
-      return;
-    }
-    // 첫 방문이나 교차 사이트 쿠키가 차단된 경우에도 로그인 후 같은 주문창으로 돌아간다.
-    const url = new URL('/login', document.querySelector('vc-shell > .hub-link').href);
-    url.searchParams.set('return_to', `/portfolio?order=${code}`);
-    link.href = url.href;
-    link.setAttribute('aria-label', `${item.name} NH 호가·주문 (새 탭)`);
+    button.hidden = !orderCodeValid(code);
+    button.dataset.code = button.hidden ? '' : code;
+    button.setAttribute('aria-label', item ? `${item.name} NH 호가·주문` : 'NH 호가·주문');
+  }
+
+  function bindOrderDialog() {
+    const button = document.getElementById('nhOrderLink');
+    const dialog = document.getElementById('nhOrderDialog');
+    const content = document.getElementById('nhOrderContent');
+    const hub = new URL(document.querySelector('vc-shell > .hub-link').href).origin;
+    let hosted = false;
+    window.addEventListener('message', event => {
+      if (event.origin !== hub) return;
+      if (window.parent !== window && event.source === window.parent && event.data?.type === 'spac:order-host') {
+        hosted = true;
+      }
+      if (dialog.open && event.source === content.firstElementChild?.contentWindow &&
+          event.data?.type === 'spac:close-order') dialog.close();
+    });
+    button.addEventListener('click', () => {
+      const code = button.dataset.code;
+      if (!orderCodeValid(code) || dialog.open) return;
+      if (hosted) {
+        window.parent.postMessage({ type: 'spac:open-order', code }, hub);
+        return;
+      }
+      const url = new URL('/spac-order', hub);
+      url.searchParams.set('code', code);
+      url.searchParams.set('theme', document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
+      const frame = document.createElement('iframe');
+      frame.title = `${code} NH 호가 및 주문 입력`;
+      frame.src = url.href;
+      document.getElementById('nhOrderTitle').textContent = `${selectedSpac().name} · NH 호가·주문`;
+      content.replaceChildren(frame);
+      dialog.showModal();
+    });
+    dialog.addEventListener('close', () => {
+      content.replaceChildren();
+      button.focus({ preventScroll: true });
+    });
   }
 
   function renderSelected() {
@@ -1915,6 +1946,7 @@
   /* ---------- 이벤트 바인딩 ---------- */
 
   function bindEvents() {
+    bindOrderDialog();
     document.getElementById('returnTrendPeriods').addEventListener('click', event => {
       const button = event.target.closest('[data-days]');
       if (!button) return;

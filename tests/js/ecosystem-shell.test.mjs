@@ -80,28 +80,18 @@ test('style.css: 방향색과 본문 폰트만 vc 토큰에 alias 한다', () =>
   assert.match(css, /--accent: #0b7285;/, '도구 accent(teal)는 그대로');
 });
 
-test('NH 주문창은 선택한 국내 종목 코드만 넘기고 선택이 사라지면 링크를 지운다', () => {
-  const link = { setAttribute() {}, removeAttribute(name) { delete this[name]; } };
-  const context = vm.createContext({
-    URL, document: {
-      getElementById: () => link,
-      querySelector: () => ({ href: 'https://hub.example/' }),
-    },
-  });
+test('NH 주문 버튼은 현재 선택한 국내 종목만 열고 이전 주문 URL을 갖지 않는다', () => {
+  const button = { dataset: {}, setAttribute() {} };
+  const context = vm.createContext({ document: { getElementById: () => button } });
   vm.runInContext(app.slice(app.indexOf('  function normalizeCode('), app.indexOf('  function findSpacByCode(')), context);
-  vm.runInContext(app.slice(app.indexOf('  function syncOrderLink('), app.indexOf('  function renderSelected(')), context);
-  for (const code of ['005930', '0205H0']) {
-    context.syncOrderLink({ code, name: '테스트' });
-    assert.equal(link.hidden, false);
-    const url = new URL(link.href);
-    assert.equal(url.origin + url.pathname, 'https://hub.example/login');
-    assert.deepEqual([...url.searchParams], [['return_to', '/portfolio?order=' + code]]);
+  vm.runInContext(app.slice(app.indexOf('  const orderCodeValid'), app.indexOf('  function bindOrderDialog(')), context);
+  for (const [code, expected] of [['005930', '005930'], ['0205H0', '0205H0'], ['0205H0&qty=1', ''], [null, '']]) {
+    context.syncOrderLink(code ? { code, name: '테스트' } : null);
+    assert.equal(button.hidden, !expected);
+    assert.equal(button.dataset.code, expected);
   }
-  for (const item of [null, { code: '0205H0&qty=1' }]) {
-    context.syncOrderLink(item);
-    assert.equal(link.hidden, true);
-    assert.equal(link.href, undefined);
-  }
+  assert.match(html, /<button [^>]*id="nhOrderLink"[^>]*aria-haspopup="dialog"/);
+  assert.match(html, /<dialog id="nhOrderDialog"/);
 });
 
 /* ---- theme-boot 블록 행위 (vm으로 실제 인라인 스크립트 실행) ---- */

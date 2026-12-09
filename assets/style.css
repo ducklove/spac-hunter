@@ -673,6 +673,25 @@ vc-shell > .hub-link {
 
 .selected-quote { text-align: right; }
 
+#nhOrderDialog {
+  width: min(880px, calc(100% - 20px));
+  height: min(850px, 92dvh);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  margin: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+}
+#nhOrderDialog[open] { display: flex; flex-direction: column; }
+#nhOrderDialog::backdrop { background: rgb(0 0 0 / 48%); }
+.nh-order-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 16px; border-bottom: 1px solid var(--border); }
+.nh-order-header h2 { margin: 0; font-size: 16px; }
+#nhOrderContent { flex: 1; min-height: 0; }
+#nhOrderContent iframe { display: block; width: 100%; height: 100%; border: 0; }
+
 .nh-order-link:not([hidden]) {
   display: inline-flex;
   align-items: center;
