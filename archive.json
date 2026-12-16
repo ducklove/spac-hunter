@@ -1,7 +1,41 @@
 {
-  "updatedAt": "2026-12-10T06:32:35.999906+09:00",
-  "count": 13,
+  "updatedAt": "2026-12-16T11:33:36.075732+09:00",
+  "count": 15,
   "spacs": [
+    {
+      "code": "473000",
+      "name": "에스케이증권제12호스팩",
+      "sponsor": "에스케이증권",
+      "listingDate": null,
+      "ipoPrice": 2000,
+      "mergerStatus": null,
+      "mergerPriceRecords": [],
+      "finalPrice": null,
+      "finalRatio": null,
+      "badges": [
+        "해산사유 발생"
+      ],
+      "lastSeen": "2026-12-15 11:29:11 KST",
+      "archivedAt": "2026-12-16T11:33:36.075732+09:00",
+      "delistReasonGuess": "사유 미확인"
+    },
+    {
+      "code": "474490",
+      "name": "유안타제16호스팩",
+      "sponsor": "유안타",
+      "listingDate": null,
+      "ipoPrice": 2000,
+      "mergerStatus": null,
+      "mergerPriceRecords": [],
+      "finalPrice": null,
+      "finalRatio": null,
+      "badges": [
+        "해산사유 발생"
+      ],
+      "lastSeen": "2026-12-15 11:29:11 KST",
+      "archivedAt": "2026-12-16T11:33:36.075732+09:00",
+      "delistReasonGuess": "사유 미확인"
+    },
     {
       "code": "475250",
       "name": "하나33호스팩",
