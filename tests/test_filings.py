@@ -1597,3 +1597,22 @@ class TestWriteOutputsIpoCalendar:
             current_json_path=tmp_path / "current.json",
         )
         assert read_payload(data_js)["ipoCalendar"] is None
+
+
+def test_verified_offerings_on_reload_and_reextraction(tmp_path, monkeypatch):
+    path = tmp_path / "filings.json"
+    path.write_text(json.dumps({"filings": {
+        "493790": {"receiptNo": "20250110000560", "offeringShares": 50_000_000},
+        "other": {"receiptNo": "different", "escrowAmount": 9_000_000_000},
+        "0044K0": {"receiptNo": "20250807000053", "parseWarnings": [
+            "escrowAmount: 패턴 미발견", "escrowAgent: 패턴 미발견"
+        ]},
+    }}))
+    cached = filings.load_filings(path)["filings"]
+    assert cached["493790"]["offeringShares"] == 5_000_000
+    assert cached["other"]["escrowAmount"] == 9_000_000_000
+    assert cached["0044K0"]["parseWarnings"] == ["escrowAgent: 패턴 미발견"]
+    monkeypatch.setattr(filings.opendart, "fetch_document_text", lambda _: "공모주식수 5,000,000주")
+    fields = filings._document_fields("20250918000264")
+    assert fields["escrowAmount"] == 10_000_000_000
+    assert fields["underwriterEscrowAmount"] == 100_000_000

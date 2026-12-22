@@ -1215,7 +1215,10 @@
       rows.push(['공모주식수', escapeHtml(`${number(filing.offeringShares)}주`)]);
     }
     if (filing && filing.escrowAmount != null && !Number.isNaN(Number(filing.escrowAmount))) {
-      rows.push(['예치금', escapeHtml(money(filing.escrowAmount))]);
+      rows.push(['공모자금 예치액', escapeHtml(money(filing.escrowAmount))]);
+      if (filing.underwriterEscrowAmount > 0) {
+        rows.push(['주관사 의무인수분 예치액', escapeHtml(money(filing.underwriterEscrowAmount))]);
+      }
     }
     if (filing && filing.escrowAgent) {
       rows.push(['예치기관', escapeHtml(String(filing.escrowAgent))]);

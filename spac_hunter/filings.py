@@ -464,6 +464,32 @@ def extract_trust_rate_change_fields(text, filing_date=None):
     return fields
 
 
+# DART 정정 투자설명서 V. 자금의 사용목적. 접수번호가 달라지면 재사용하지 않는다.
+# escrowAmount는 공모주에 대응하는 원금만 포함한다. 주관사 의무인수분은 별도 기록.
+_VERIFIED_OFFERINGS = {
+    "20250110000560": {"offeringShares": 5_000_000},  # 유안타17호
+    "20241107000228": {"escrowAmount": 11_000_000_000},  # 대신19호
+    "20260521000518": {"escrowAmount": 13_000_000_000},  # 대신20호
+    "20250807000053": {"escrowAmount": 14_000_000_000},  # 삼성10호
+    "20250918000264": {"escrowAmount": 10_000_000_000, "underwriterEscrowAmount": 100_000_000},
+    "20251117000034": {"escrowAmount": 12_000_000_000},  # 삼성12호 전액 예치 및 수수료 문단
+    "20260109000087": {"escrowAmount": 12_000_000_000},  # 삼성13호
+    "20251202000413": {"escrowAmount": 11_000_000_000, "underwriterEscrowAmount": 110_000_000},
+    "20260608000232": {"escrowAmount": 14_000_000_000},  # 메리츠2호
+}
+
+
+def _apply_verified_offering(receipt_no, entry):
+    verified = _VERIFIED_OFFERINGS.get(receipt_no)
+    if verified:
+        entry.update(verified)
+        entry["parseWarnings"] = [
+            warning for warning in entry.get("parseWarnings") or []
+            if warning.partition(":")[0] not in verified
+        ]
+    return entry
+
+
 def load_filings(path=None):
     """Read filings.json; missing or corrupt files fall back to an empty store."""
     path = Path(path) if path else FILINGS_JSON_PATH
@@ -482,6 +508,12 @@ def load_filings(path=None):
     for entry in filings.values():
         if isinstance(entry, dict) and "escrowAgent" in entry:
             entry["escrowAgent"] = clean_escrow_agent(entry.get("escrowAgent"))
+        if isinstance(entry, dict):
+            _apply_verified_offering(entry.get("receiptNo"), entry)
+    if isinstance(calendar_docs, dict):
+        for receipt_no, doc in calendar_docs.items():
+            if isinstance(doc, dict):
+                _apply_verified_offering(receipt_no, doc)
     return {
         "filings": filings,
         "calendarDocs": dict(calendar_docs) if isinstance(calendar_docs, dict) else {},
@@ -543,7 +575,7 @@ def _document_fields(receipt_no):
         fields = _empty_fields()
         fields["parseWarnings"] = [f"문서 추출 실패: {exc}"]
         return fields
-    return extract_filing_fields(text)
+    return _apply_verified_offering(receipt_no, extract_filing_fields(text))
 
 
 def _document_trust_rate_change_fields(receipt_no, filing_date=None, fetcher=None, source_label="OpenDART"):
@@ -569,7 +601,7 @@ def _filing_entry(receipt_no, report_name, filing_date, url, fields, now):
         entry[key] = clean_escrow_agent(value) if key == "escrowAgent" else value
     entry["extractedAt"] = now.isoformat()
     entry["parseWarnings"] = list(fields.get("parseWarnings") or [])
-    return entry
+    return _apply_verified_offering(receipt_no, entry)
 
 
 def _is_trust_rate_change_row(row):
