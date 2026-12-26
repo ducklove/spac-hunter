@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-25T23:11:38.974509+09:00",
+  "generatedAt": "2026-12-26T22:37:21.320015+09:00",
   "alerts": [
+    {
+      "id": "2026-12-26|near_liquidation|477340",
+      "date": "2026-12-26",
+      "type": "near_liquidation",
+      "code": "477340",
+      "name": "에이치엠씨제7호스팩",
+      "title": "에이치엠씨제7호스팩 청산 6개월 이내 진입",
+      "detail": "청산예정일 2027-06-24 (D-180)",
+      "url": "https://finance.naver.com/item/main.naver?code=477340"
+    },
+    {
+      "id": "2026-12-26|near_liquidation|478440",
+      "date": "2026-12-26",
+      "type": "near_liquidation",
+      "code": "478440",
+      "name": "미래에셋비전스팩6호",
+      "title": "미래에셋비전스팩6호 청산 6개월 이내 진입",
+      "detail": "청산예정일 2027-06-24 (D-180)",
+      "url": "https://finance.naver.com/item/main.naver?code=478440"
+    },
     {
       "id": "2026-12-23|merger_applied|469480",
       "date": "2026-12-23",
